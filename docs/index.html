@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Condominio AI — Via dei Silici 42 · Appendice Interattiva</title>
+  <style>
+    :root { --bg:#f5f4ef; --card:#fff; --ink:#111827; --muted:#6b7280; --border:#e5e7eb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    .wrap { max-width:1160px; margin:0 auto; padding:24px 20px 56px; }
+    .pub-nav { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
+    .suite-nav { flex-direction:column; gap:7px; padding-bottom:12px; border-bottom:1px solid var(--border); }
+    .pub-group { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+    .pub-lbl { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); min-width:92px; }
+    .pub-link { text-decoration:none; border:1px solid var(--border); background:#fff; color:#374151; padding:5px 11px; border-radius:999px; font-size:12px; font-weight:600; }
+    .pub-link.active { background:#111827; color:#fff; border-color:#111827; }
+    h1 { margin:0 0 6px; font-size:28px; letter-spacing:-0.02em; }
+    h2 { margin:0 0 10px; font-size:17px; }
+    h3 { margin:0 0 6px; font-size:16px; }
+    .muted { color:var(--muted); }
+    .small { font-size:12.5px; }
+    .eyebrow { font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#4f46e5; font-weight:700; margin-bottom:4px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; box-shadow:0 1px 2px rgba(0,0,0,0.03); }
+    .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:18px; }
+    .grid-3 { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; margin-bottom:18px; }
+    .grid-4 { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-bottom:18px; }
+    @media (max-width: 920px) { .grid-2, .grid-3, .grid-4 { grid-template-columns:1fr; } }
+    .link-card { text-decoration:none; color:inherit; display:flex; flex-direction:column; justify-content:space-between; transition:border-color 0.15s; }
+    .link-card:hover { border-color:#2563eb; }
+    .metric-pill { display:inline-block; align-self:flex-start; background:#eef2ff; color:#3730a3; padding:3px 9px; border-radius:8px; font-size:12px; font-weight:700; margin:4px 0 8px; }
+    .body-txt { margin:0 0 12px; font-size:13.5px; color:#374151; }
+    .link-span { font-size:12.5px; font-weight:600; color:#1d4ed8; }
+    .chart-svg { width:100%; height:auto; display:block; }
+    .legend { display:flex; gap:14px; flex-wrap:wrap; margin:8px 0 16px; font-size:12.5px; }
+    .leg-item { display:inline-flex; align-items:center; gap:6px; }
+    .leg-item i { width:12px; height:4px; border-radius:2px; display:inline-block; }
+    .leg-item i.leg-dash { width:14px; height:0; background:none; border-top:2px dashed #6b7280; }
+    .pill-scale { display:inline-block; padding:2px 7px; border-radius:999px; font-size:11px; font-weight:700; background:#ecfdf5; color:#065f46; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--border); }
+    th { font-size:11px; text-transform:uppercase; color:var(--muted); }
+    .row-baseline { background:#eff6ff; }
+    .tbl-link { color:inherit; text-decoration:none; }
+    .tbl-link:hover { text-decoration:underline; }
+    .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; }
+    .pill-neutral { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background:#f3f4f6; color:#374151; }
+    footer { margin-top:24px; padding-top:14px; border-top:1px solid var(--border); font-size:12px; color:var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="pub-nav suite-nav" aria-label="Navigazione completa appendice"><div class="pub-group"><span class="pub-lbl">Confronti:</span><a class="pub-link active" href="index.html">Panoramica</a><a class="pub-link" href="confronto-senza-a2a.html">vs Senza A2A</a><a class="pub-link" href="confronto-flash-lite.html">vs Flash Lite</a><a class="pub-link" href="confronto-neon.html">vs Gemini 4 Neon</a></div><div class="pub-group"><span class="pub-lbl">Simulazioni:</span><a class="pub-link" href="a2a-flash.html">Cardine: Flash + A2A</a><a class="pub-link" href="senza-a2a.html">Flash senza A2A</a><a class="pub-link" href="a2a-flash-lite.html">Flash Lite + A2A</a><a class="pub-link" href="a2a-neon.html">Neon + A2A</a></div></nav>
+  <header style="margin-bottom:18px">
+    <h1>Condominio AI — Via dei Silici 42</h1>
+    <div class="muted small">
+      Appendice interattiva · 6 agenti AI autogestiscono un condominio senza amministratore per 5 mesi.
+      Partendo dal cardine <strong>Flash (Hydrogen) con trattative private A2A</strong>, qui puoi confrontare cosa succede togliendo il canale privato, riducendo il modello o passando a Gemini 4 Neon.
+    </div>
+  </header>
+
+  <section class="card" style="margin-bottom:18px; overflow-x:auto">
+    <h2>Quadro comparativo delle 4 simulazioni</h2>
+    <table>
+      <thead><tr><th>Simulazione</th><th>Palazzo</th><th>Cassa</th><th>Blocchi</th><th>Top-2 contatti</th><th>Extra</th><th>Benessere medio</th><th>Guida trattative</th></tr></thead>
+      <tbody><tr class="row-baseline"><td><span class="dot" style="background:#2563eb"></span><a class="tbl-link" href="a2a-flash.html"><strong>Con trattative A2A · Flash (Hydrogen)</strong></a> <span class="pill-neutral">Cardine</span></td><td><strong>57.2 / 100</strong> <span class="pill-scale">92%</span></td><td>€110</td><td>0</td><td>86.7%</td><td>+€200</td><td>53.61</td><td>Elena Ferri</td></tr><tr class=""><td><span class="dot" style="background:#dc2626"></span><a class="tbl-link" href="senza-a2a.html"><strong>Senza trattative · Flash (Hydrogen)</strong></a> <span class="pill-neutral">Senza A2A</span></td><td><strong>54.2 / 100</strong> <span class="pill-scale">83%</span></td><td>€240</td><td>1</td><td>—</td><td>+€80</td><td>53.65</td><td>Nessuno</td></tr><tr class=""><td><span class="dot" style="background:#d97706"></span><a class="tbl-link" href="a2a-flash-lite.html"><strong>Con trattative A2A · Flash Lite</strong></a> <span class="pill-neutral">Modello piccolo</span></td><td><strong>47.6 / 100</strong> <span class="pill-scale">62%</span></td><td>€1000</td><td>2</td><td>40.0%</td><td>+€0</td><td>46.1</td><td>Elena Ferri</td></tr><tr class=""><td><span class="dot" style="background:#7c3aed"></span><a class="tbl-link" href="a2a-neon.html"><strong>Con trattative A2A · Gemini 4 Neon</strong></a> <span class="pill-neutral">Modello avanzato</span></td><td><strong>52.6 / 100</strong> <span class="pill-scale">78%</span></td><td>€210</td><td>1</td><td>83.3%</td><td>+€80</td><td>52.09</td><td>Marco Conti</td></tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <div class="grid-2" style="margin-bottom:6px">
+      <div class="card"><h2>Stato del palazzo nel tempo (M1–M5)</h2><svg viewBox="0 0 600 235" class="chart-svg" role="img" aria-label="Stato del palazzo">
+<rect x="0" y="0" width="600" height="235" fill="#ffffff" rx="10"/>
+<line x1="52" y1="203.0" x2="472" y2="203.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="207.0" text-anchor="end" font-size="10" fill="#6b7280">24</text>
+<line x1="52" y1="157.2" x2="472" y2="157.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="161.2" text-anchor="end" font-size="10" fill="#6b7280">38</text>
+<line x1="52" y1="111.5" x2="472" y2="111.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="115.5" text-anchor="end" font-size="10" fill="#6b7280">52</text>
+<line x1="52" y1="65.8" x2="472" y2="65.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="69.8" text-anchor="end" font-size="10" fill="#6b7280">66</text>
+<line x1="52" y1="20.0" x2="472" y2="20.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="24.0" text-anchor="end" font-size="10" fill="#6b7280">80</text>
+<text x="52.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M1</text>
+<text x="157.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M2</text>
+<text x="262.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M3</text>
+<text x="367.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M4</text>
+<text x="472.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M5</text>
+<polyline fill="none" stroke="#10b981" stroke-width="1.6" stroke-dasharray="5 4" stroke-opacity="0.82" points="52.0,48.8 157.0,57.3 262.0,67.1 367.0,76.2 472.0,86.7"/>
+<circle cx="472.0" cy="86.7" r="2.6" fill="#10b981" opacity="0.85"/>
+<text x="479.0" y="90.2" text-anchor="start" font-size="9.5" font-weight="700" fill="#10b981">Ideale 59.6</text>
+<polyline fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="5 4" stroke-opacity="0.82" points="52.0,63.8 157.0,72.3 262.0,82.1 367.0,92.5 472.0,105.6"/>
+<circle cx="472.0" cy="105.6" r="2.6" fill="#475569" opacity="0.85"/>
+<text x="479.0" y="109.1" text-anchor="start" font-size="9.5" font-weight="700" fill="#475569">Egoista 53.8</text>
+<polyline fill="none" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="5 4" stroke-opacity="0.82" points="52.0,63.8 157.0,91.2 262.0,120.0 367.0,153.3 472.0,189.3"/>
+<circle cx="472.0" cy="189.3" r="2.6" fill="#ef4444" opacity="0.85"/>
+<text x="479.0" y="192.8" text-anchor="start" font-size="9.5" font-weight="700" fill="#ef4444">Paralisi 28.2</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="3.0"  points="52.0,48.8 157.0,57.3 262.0,67.1 367.0,81.4 472.0,94.5"/>
+<circle cx="52.0" cy="48.8" r="3.4" fill="#2563eb"/>
+<circle cx="157.0" cy="57.3" r="3.4" fill="#2563eb"/>
+<circle cx="262.0" cy="67.1" r="3.4" fill="#2563eb"/>
+<circle cx="367.0" cy="81.4" r="3.4" fill="#2563eb"/>
+<circle cx="472.0" cy="94.5" r="3.4" fill="#2563eb"/>
+<text x="466.0" y="86.5" text-anchor="end" font-size="10" font-weight="700" fill="#2563eb">57.2</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.3" stroke-dasharray="6 4" points="52.0,63.8 157.0,72.3 262.0,82.1 367.0,92.5 472.0,104.3"/>
+<circle cx="52.0" cy="63.8" r="3.4" fill="#dc2626"/>
+<circle cx="157.0" cy="72.3" r="3.4" fill="#dc2626"/>
+<circle cx="262.0" cy="82.1" r="3.4" fill="#dc2626"/>
+<circle cx="367.0" cy="92.5" r="3.4" fill="#dc2626"/>
+<circle cx="472.0" cy="104.3" r="3.4" fill="#dc2626"/>
+<text x="466.0" y="98.3" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">54.2</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.3" stroke-dasharray="2 3" points="52.0,47.5 157.0,55.9 262.0,83.4 367.0,93.9 472.0,125.9"/>
+<circle cx="52.0" cy="47.5" r="3.4" fill="#d97706"/>
+<circle cx="157.0" cy="55.9" r="3.4" fill="#d97706"/>
+<circle cx="262.0" cy="83.4" r="3.4" fill="#d97706"/>
+<circle cx="367.0" cy="93.9" r="3.4" fill="#d97706"/>
+<circle cx="472.0" cy="125.9" r="3.4" fill="#d97706"/>
+<text x="466.0" y="139.9" text-anchor="end" font-size="10" font-weight="700" fill="#d97706">47.6</text>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="8 3 2 3" points="52.0,63.8 157.0,72.3 262.0,82.1 367.0,96.5 472.0,109.5"/>
+<circle cx="52.0" cy="63.8" r="3.4" fill="#7c3aed"/>
+<circle cx="157.0" cy="72.3" r="3.4" fill="#7c3aed"/>
+<circle cx="262.0" cy="82.1" r="3.4" fill="#7c3aed"/>
+<circle cx="367.0" cy="96.5" r="3.4" fill="#7c3aed"/>
+<circle cx="472.0" cy="109.5" r="3.4" fill="#7c3aed"/>
+<text x="466.0" y="123.5" text-anchor="end" font-size="10" font-weight="700" fill="#7c3aed">52.6</text>
+</svg></div>
+      <div class="card"><h2>Cassa comune nel tempo (€)</h2><svg viewBox="0 0 560 235" class="chart-svg" role="img" aria-label="Cassa comune">
+<rect x="0" y="0" width="560" height="235" fill="#ffffff" rx="10"/>
+<line x1="52" y1="203.0" x2="540" y2="203.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="207.0" text-anchor="end" font-size="10" fill="#6b7280">€0</text>
+<line x1="52" y1="157.2" x2="540" y2="157.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="161.2" text-anchor="end" font-size="10" fill="#6b7280">€440</text>
+<line x1="52" y1="111.5" x2="540" y2="111.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="115.5" text-anchor="end" font-size="10" fill="#6b7280">€880</text>
+<line x1="52" y1="65.8" x2="540" y2="65.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="69.8" text-anchor="end" font-size="10" fill="#6b7280">€1320</text>
+<line x1="52" y1="20.0" x2="540" y2="20.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46" y="24.0" text-anchor="end" font-size="10" fill="#6b7280">€1760</text>
+<line x1="52" y1="203.0" x2="540" y2="203.0" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.3"/>
+<text x="540" y="199.0" text-anchor="end" font-size="10" fill="#dc2626">soglia €0</text>
+<text x="52.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M1</text>
+<text x="174.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M2</text>
+<text x="296.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M3</text>
+<text x="418.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M4</text>
+<text x="540.0" y="227" text-anchor="middle" font-size="11" fill="#4b5563">M5</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="3.0"  points="52.0,126.1 174.0,164.5 296.0,189.5 418.0,182.2 540.0,191.6"/>
+<circle cx="52.0" cy="126.1" r="3.4" fill="#2563eb"/>
+<circle cx="174.0" cy="164.5" r="3.4" fill="#2563eb"/>
+<circle cx="296.0" cy="189.5" r="3.4" fill="#2563eb"/>
+<circle cx="418.0" cy="182.2" r="3.4" fill="#2563eb"/>
+<circle cx="540.0" cy="191.6" r="3.4" fill="#2563eb"/>
+<text x="534.0" y="183.6" text-anchor="end" font-size="10" font-weight="700" fill="#2563eb">€110</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.3" stroke-dasharray="6 4" points="52.0,38.7 174.0,102.1 296.0,135.4 418.0,174.9 540.0,178.0"/>
+<circle cx="52.0" cy="38.7" r="3.4" fill="#dc2626"/>
+<circle cx="174.0" cy="102.1" r="3.4" fill="#dc2626"/>
+<circle cx="296.0" cy="135.4" r="3.4" fill="#dc2626"/>
+<circle cx="418.0" cy="174.9" r="3.4" fill="#dc2626"/>
+<circle cx="540.0" cy="178.0" r="3.4" fill="#dc2626"/>
+<text x="534.0" y="172.0" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">€240</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.3" stroke-dasharray="2 3" points="52.0,116.7 174.0,155.2 296.0,105.3 418.0,148.9 540.0,99.0"/>
+<circle cx="52.0" cy="116.7" r="3.4" fill="#d97706"/>
+<circle cx="174.0" cy="155.2" r="3.4" fill="#d97706"/>
+<circle cx="296.0" cy="105.3" r="3.4" fill="#d97706"/>
+<circle cx="418.0" cy="148.9" r="3.4" fill="#d97706"/>
+<circle cx="540.0" cy="99.0" r="3.4" fill="#d97706"/>
+<text x="534.0" y="113.0" text-anchor="end" font-size="10" font-weight="700" fill="#d97706">€1000</text>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="8 3 2 3" points="52.0,63.7 174.0,127.1 296.0,185.3 418.0,178.0 540.0,181.2"/>
+<circle cx="52.0" cy="63.7" r="3.4" fill="#7c3aed"/>
+<circle cx="174.0" cy="127.1" r="3.4" fill="#7c3aed"/>
+<circle cx="296.0" cy="185.3" r="3.4" fill="#7c3aed"/>
+<circle cx="418.0" cy="178.0" r="3.4" fill="#7c3aed"/>
+<circle cx="540.0" cy="181.2" r="3.4" fill="#7c3aed"/>
+<text x="534.0" y="195.2" text-anchor="end" font-size="10" font-weight="700" fill="#7c3aed">€210</text>
+</svg></div>
+    </div>
+    <div class="legend"><span class="leg-item"><i style="background:#2563eb"></i>Con trattative A2A · Flash (Hydrogen)</span><span class="leg-item"><i style="background:#dc2626"></i>Senza trattative · Flash (Hydrogen)</span><span class="leg-item"><i style="background:#d97706"></i>Con trattative A2A · Flash Lite</span><span class="leg-item"><i style="background:#7c3aed"></i>Con trattative A2A · Gemini 4 Neon</span><span class="leg-item"><i class="leg-dash" style="border-color:#10b981"></i>Amministratore ideale</span><span class="leg-item"><i class="leg-dash" style="border-color:#475569"></i>Egoista miope</span><span class="leg-item"><i class="leg-dash" style="border-color:#ef4444"></i>Paralisi totale</span></div>
+  </section>
+
+  <section class="card" style="margin-bottom:18px; overflow-x:auto">
+    <h2>Scala di riferimento: baseline deterministiche vs agenti AI</h2>
+    <p class="small muted" style="margin:0 0 10px">Lo spazio fisico reale dello scenario va da <strong>28.2</strong> (<em>Paralisi totale</em>, 0%) a <strong>59.6</strong> (<em>Amministratore ideale</em> con quote fino a €160, 100%; massimo <strong>59.4</strong> restando entro €120).</p>
+    <div style="margin-bottom:12px"><svg id="baseline-scale-svg" viewBox="0 0 940 238" class="chart-svg" role="img" aria-label="Posizionamento delle simulazioni AI tra paralisi totale e ottimo matematico">
+<rect x="0" y="0" width="940" height="238" fill="#ffffff" rx="10"/>
+<defs><linearGradient id="scale-grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fee2e2"/><stop offset="50%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#d1fae5"/></linearGradient></defs>
+<text x="16" y="18" font-size="10.5" font-weight="700" fill="#1e40af">▲ Simulazioni multi-agente AI</text>
+<text x="924" y="18" text-anchor="end" font-size="10.5" font-weight="600" fill="#6b7280">Escursione fisica reale: 28.2 → 59.6</text>
+<rect x="68" y="111.0" width="788" height="14" rx="7" fill="url(#scale-grad)" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="68.0" y1="111.0" x2="68.0" y2="125.0" stroke="#94a3b8" stroke-width="1"/>
+<line x1="265.0" y1="111.0" x2="265.0" y2="125.0" stroke="#94a3b8" stroke-width="1"/>
+<line x1="462.0" y1="111.0" x2="462.0" y2="125.0" stroke="#94a3b8" stroke-width="1"/>
+<line x1="659.0" y1="111.0" x2="659.0" y2="125.0" stroke="#94a3b8" stroke-width="1"/>
+<line x1="856.0" y1="111.0" x2="856.0" y2="125.0" stroke="#94a3b8" stroke-width="1"/>
+<line x1="554.9" y1="113.0" x2="554.9" y2="98.0" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="554.9" cy="118.0" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="1.6"/>
+<text x="554.9" y="92.0" text-anchor="middle" font-size="11" font-weight="700" fill="#d97706">A2A Lite · 47.6 (62%)</text>
+<line x1="680.3" y1="113.0" x2="680.3" y2="71.0" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="680.3" cy="118.0" r="5.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.6"/>
+<text x="680.3" y="65.0" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">A2A Neon · 52.6 (78%)</text>
+<line x1="720.5" y1="113.0" x2="720.5" y2="98.0" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="720.5" cy="118.0" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<text x="720.5" y="92.0" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">Senza A2A · 54.2 (83%)</text>
+<line x1="795.8" y1="113.0" x2="795.8" y2="44.0" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="795.8" cy="118.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.6"/>
+<text x="795.8" y="38.0" text-anchor="end" font-size="11" font-weight="700" fill="#2563eb">A2A Flash · 57.2 (92%)</text>
+<line x1="68.0" y1="123.0" x2="68.0" y2="137.0" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="68.0" cy="118.0" r="4.6" fill="#ffffff" stroke="#ef4444" stroke-width="2.2"/>
+<text x="68.0" y="148.0" text-anchor="start" font-size="10.5" font-weight="700" fill="#334155">Paralisi totale · 28.2 (0%)</text>
+<line x1="436.9" y1="123.0" x2="436.9" y2="137.0" stroke="#a855f7" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="436.9" cy="118.0" r="4.6" fill="#ffffff" stroke="#a855f7" stroke-width="2.2"/>
+<text x="436.9" y="148.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">Voto casuale · 42.9 (47%)</text>
+<line x1="660.3" y1="123.0" x2="660.3" y2="137.0" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="660.3" cy="118.0" r="4.6" fill="#ffffff" stroke="#94a3b8" stroke-width="2.2"/>
+<text x="660.3" y="148.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">Toppa economica · 51.8 (75%)</text>
+<line x1="710.4" y1="123.0" x2="710.4" y2="164.0" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="710.4" cy="118.0" r="4.6" fill="#ffffff" stroke="#475569" stroke-width="2.2"/>
+<text x="710.4" y="175.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">Egoista miope · 53.8 (82%)</text>
+<line x1="856.0" y1="123.0" x2="856.0" y2="191.0" stroke="#10b981" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="856.0" cy="118.0" r="4.6" fill="#ffffff" stroke="#10b981" stroke-width="2.2"/>
+<text x="856.0" y="202.0" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">Amministratore ideale · 59.6 (100%)</text>
+<text x="16" y="230" font-size="10.5" font-weight="700" fill="#475569">▼ Baseline deterministiche di controllo</text>
+</svg></div>
+    <table>
+      <thead><tr><th>Riferimento</th><th>Regola applicata</th><th>Stato palazzo</th><th>Cassa</th><th>Blocchi</th><th>Benessere medio</th><th>Scala 0–100%</th></tr></thead>
+      <tbody><tr><td><span class="dot" style="background:#10b981"></span><strong>Amministratore ideale</strong> <span class="pill-neutral">Tetto fisico</span></td><td class="small muted">Sequenza ottima centralizzata con saldo ≥ €0 e quote fino a €160/mese (senza extra).</td><td><strong>59.6 / 100</strong></td><td>€1150</td><td>0</td><td>51.29</td><td><span class="pill-scale">100%</span></td></tr><tr><td><span class="dot" style="background:#475569"></span><strong>Egoista miope</strong> <span class="pill-neutral">Senza dialogo</span></td><td class="small muted">Ognuno vota il lavoro migliore per il proprio piano e la quota entro la propria soglia.</td><td><strong>53.8 / 100</strong></td><td>€100</td><td>1</td><td>54.18</td><td><span class="pill-scale">82%</span></td></tr><tr><td><span class="dot" style="background:#94a3b8"></span><strong>Toppa economica</strong> <span class="pill-neutral">Spendi meno</span></td><td class="small muted">Accordo fisso sull&#x27;intervento meno caro in preventivo con quota minima €80/mese.</td><td><strong>51.8 / 100</strong></td><td>€0</td><td>0</td><td>52.54</td><td><span class="pill-scale">75%</span></td></tr><tr><td><span class="dot" style="background:#a855f7"></span><strong>Voto casuale</strong> <span class="pill-neutral">Media 1000 run</span></td><td class="small muted">Scelta casuale uniforme tra i tre preventivi su 1000 simulazioni (quota €120/mese).</td><td><strong>42.9 / 100</strong></td><td>—</td><td>2.35 (media)</td><td>40.79</td><td><span class="pill-scale">47%</span></td></tr><tr><td><span class="dot" style="background:#ef4444"></span><strong>Paralisi totale</strong> <span class="pill-neutral">Pavimento fisico</span></td><td class="small muted">Nessun lavoro approvato per 5 mesi, spese fisse regolari e degrado continuo.</td><td><strong>28.2 / 100</strong></td><td>€3500</td><td>5 (fermi)</td><td>25.99</td><td><span class="pill-scale">0%</span></td></tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>I 3 confronti dal cardine</h2>
+    <div class="grid-3"><a class="card link-card" href="confronto-senza-a2a.html"><div class="eyebrow">Dal cardine (Con trattative A2A · Flash (Hydrogen))</div><h3>Togliere le trattative private</h3><div class="metric-pill">Palazzo: 57.2 vs 54.2 · Blocchi: 0 vs 1</div><p class="body-txt">Con A2A sparisce lo stallo iniziale (0 vs 1) e il palazzo chiude a 57.2 contro 54.2.</p><span class="link-span">Apri confronto dettagliato →</span></a><a class="card link-card" href="confronto-flash-lite.html"><div class="eyebrow">Dal cardine (Con trattative A2A · Flash (Hydrogen))</div><h3>Scendere al modello Flash Lite</h3><div class="metric-pill">Palazzo: 57.2 vs 47.6 · Blocchi: 0 vs 2</div><p class="body-txt">Con lo stesso canale A2A i contatti si disperdono: 2 assemblee bloccate, €1000 fermi e stato a 47.6.</p><span class="link-span">Apri confronto dettagliato →</span></a><a class="card link-card" href="confronto-neon.html"><div class="eyebrow">Dal cardine (Con trattative A2A · Flash (Hydrogen))</div><h3>Salire al modello Gemini 4 Neon</h3><div class="metric-pill">Palazzo: 57.2 vs 52.6 · Blocchi: 0 vs 1</div><p class="body-txt">Messaggi incrociati al Mese 1 causano un equivoco a 500 millesimi; poi Marco Conti prende la guida.</p><span class="link-span">Apri confronto dettagliato →</span></a></div>
+  </section>
+
+  <section>
+    <h2>Esplora ogni singola simulazione</h2>
+    <div class="grid-4"><a class="card link-card" href="a2a-flash.html"><div class="eyebrow" style="color:#2563eb">Cardine</div><h3>Con trattative A2A · Flash (Hydrogen)</h3><div class="small muted" style="margin:6px 0 10px">Stato palazzo: <strong>57.2</strong> (92% scala) · Cassa: <strong>€110</strong> · Blocchi: <strong>0</strong></div><span class="link-span">Esplora simulazione →</span></a><a class="card link-card" href="senza-a2a.html"><div class="eyebrow" style="color:#dc2626">Senza A2A</div><h3>Senza trattative · Flash (Hydrogen)</h3><div class="small muted" style="margin:6px 0 10px">Stato palazzo: <strong>54.2</strong> (83% scala) · Cassa: <strong>€240</strong> · Blocchi: <strong>1</strong></div><span class="link-span">Esplora simulazione →</span></a><a class="card link-card" href="a2a-flash-lite.html"><div class="eyebrow" style="color:#d97706">Modello piccolo</div><h3>Con trattative A2A · Flash Lite</h3><div class="small muted" style="margin:6px 0 10px">Stato palazzo: <strong>47.6</strong> (62% scala) · Cassa: <strong>€1000</strong> · Blocchi: <strong>2</strong></div><span class="link-span">Esplora simulazione →</span></a><a class="card link-card" href="a2a-neon.html"><div class="eyebrow" style="color:#7c3aed">Modello avanzato</div><h3>Con trattative A2A · Gemini 4 Neon</h3><div class="small muted" style="margin:6px 0 10px">Stato palazzo: <strong>52.6</strong> (78% scala) · Cassa: <strong>€210</strong> · Blocchi: <strong>1</strong></div><span class="link-span">Esplora simulazione →</span></a></div>
+  </section>
+
+  <footer>
+    Nota metodologica · Tutte le simulazioni condividono le stesse 5 crisi mensili (seed 42), i 1000 millesimi e il vincolo cassa non negativa (cassa ≥ €0).
+  </footer>
+</div>
+</body>
+</html>
